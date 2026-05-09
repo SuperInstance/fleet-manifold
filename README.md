@@ -1,5 +1,15 @@
 # fleet-manifold ⚒️
 
+
+## Meta
+
+**Domain:** constraint-theory
+**Depends on:** —
+**Depended by:** —
+**Implements:** Constraint manifold geometry for fleet state analysis — curved manifold, 33× com...
+**Related:** —
+
+
 **Constraint manifold geometry for fleet state analysis.**
 
 Built from 162 GPU experiments proving the fleet constraint manifold is fundamentally curved, compressible, and encodes agent identity.
