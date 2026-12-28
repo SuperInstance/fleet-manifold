@@ -5,4 +5,10 @@ edition = "2021"
 description = "Constraint manifold geometry for fleet state analysis — curved manifold, 33× compression, 99.4% identity decoding"
 license = "MIT"
 
+repository = "https://github.com/SuperInstance/fleet-manifold"
+homepage = "https://github.com/SuperInstance/fleet-manifold"
+documentation = "https://docs.rs/fleet-manifold"
+readme = "README.md"
+keywords = ["fleet", "manifold", "mathematics", "rust"]
+categories = ["mathematics", "science"]
 [dependencies]
